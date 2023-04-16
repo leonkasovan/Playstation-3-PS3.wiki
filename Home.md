@@ -7,4 +7,4 @@ Source: https://github.com/bucanero/pkgi-ps3 [(latest apps)](https://github.com/
 2. Generate db for PKGi from nopaystation.com  
 Download lua script from here and run it.  
 It will generate *.txt files.  
-Copy files to PS3 /dev/hdd0/NP00PKGI3/USRDIR.  
+Copy files to PS3 /dev_hdd0/game/NP00PKGI3/USRDIR.  
