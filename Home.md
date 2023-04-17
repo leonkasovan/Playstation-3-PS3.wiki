@@ -15,10 +15,13 @@ After PS3 is successfully activated, account may be logged off and disable the n
 Source: https://github.com/bucanero/pkgi-ps3 [(latest apps)](https://github.com/bucanero/pkgi-ps3/releases/download/v1.2.4/pkgi-ps3.pkg)  
 
 3. Generate db for PKGi from nopaystation.com  
-Download lua script from here and run it.  
+Download lua script from [here](https://raw.githubusercontent.com/leonkasovan/luax/main/lua-script/pkgi_db_generator/pkgi_db_generator.lua) and run it.  
 It will generate *.txt files.  
 Copy files to PS3 /dev_hdd0/game/NP00PKGI3/USRDIR.  
 
+4. Or use this enhanced version of PKGi  
+Download it from [here.](https://github.com/leonkasovan/Playstation-3-PS3/releases/download/v1.2.4/pkgi-ps3-plus-db.v1.2.4.pkg)    
+Install via HEN and just run it(No need generate db pkgi.txt). 
 ***
 ![image](https://user-images.githubusercontent.com/110372618/232358712-7c52343a-885e-420b-8f56-9a180b3d7386.png) 
 ***
