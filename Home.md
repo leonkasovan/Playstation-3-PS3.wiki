@@ -1,6 +1,11 @@
 Welcome to the Playstation-3-PS3 wiki!
 
 ## Download games for PS3
+0. Generate Device Setup Password
+Use PC/Laptop/Tablet and login to sony website.
+Goto: Account Setting -> Security -> Device Setup Password
+![image](https://user-images.githubusercontent.com/110372618/232358712-7c52343a-885e-420b-8f56-9a180b3d7386.png)
+![image](https://user-images.githubusercontent.com/110372618/232358751-55820567-ab56-4c02-91e9-bed9338eb20b.png)
 
 1. Enable network and activate the PS3 (sign in first)  
 Sign in using user id (dhani.novan@gmail.com) and generated device setup password(Fxd56E93RNHY).  
