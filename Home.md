@@ -3,13 +3,13 @@ Welcome to the Playstation-3-PS3 wiki!
 ## Download games for PS3
 0. Generate Device Setup Password
 Use PC/Laptop/Tablet and login to sony website.
-Goto: Account Setting -> Security -> Device Setup Password
+Goto: Account Setting -> Security -> Device Setup Password -> Generate or Manage Device Setup Passwords  
 ![image](https://user-images.githubusercontent.com/110372618/232358712-7c52343a-885e-420b-8f56-9a180b3d7386.png)
+--  
 ![image](https://user-images.githubusercontent.com/110372618/232358751-55820567-ab56-4c02-91e9-bed9338eb20b.png)
 
 1. Enable network and activate the PS3 (sign in first)  
 Sign in using user id (dhani.novan@gmail.com) and generated device setup password(Fxd56E93RNHY).  
-![image](https://user-images.githubusercontent.com/110372618/232358050-baabdcf1-a9b2-4c58-a9b5-17618a7e8df7.png)
 Go to [PlayStation Network] > [Account Management] > [System Activation] > [PS3™], and then select [Game] or [Video].  
 After PS3 is successfully activated, account may be logged off and disable the network.
 
@@ -20,5 +20,6 @@ Source: https://github.com/bucanero/pkgi-ps3 [(latest apps)](https://github.com/
 Download lua script from here and run it.  
 It will generate *.txt files.  
 Copy files to PS3 /dev_hdd0/game/NP00PKGI3/USRDIR.  
-
+--
+![image](https://user-images.githubusercontent.com/110372618/232358050-baabdcf1-a9b2-4c58-a9b5-17618a7e8df7.png)
 
